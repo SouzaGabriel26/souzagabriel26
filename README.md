@@ -26,7 +26,7 @@ In production I have shipped a multi agent pipeline in which the pipeline itself
 ```mermaid
 flowchart LR
   input[Input] --> model[Model]
-  model -->|optional tool call| tool[Tool]
+  model -.->|optional tool call| tool[Tool]
   tool -->|result always returns| model
   model --> output[Final answer]
   model -.-> trace[Tracing and evals]
