@@ -21,7 +21,7 @@ Computer Science degree from FAESA (2021 to 2024).
 
 In production I have shipped a multi agent report pipeline in which the pipeline itself orchestrates. Deterministic steps fetch and scrape data in parallel. Small tool using agents then extract listing signals, check API data against listings, and band comps. Valuation stays deterministic. I have also built a LangGraph agent with human in the loop, where the team reviews a campaign draft before it is sent. Structured outputs are validated with Zod. I evaluate agents offline and in production with Langfuse (tracing and evals).
 
-Python, MCP and RAG are part of my stack as skills I am still deepening. I have not shipped production RAG yet.
+Python, MCP and RAG are also part of my stack.
 
 ```mermaid
 flowchart LR
