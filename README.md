@@ -2,8 +2,6 @@
 
 Software Engineer. I build fullstack products with TypeScript, Next.js, Node.js and PostgreSQL, and I ship LLM agents with tool calling and evals.
 
-I currently work as a Software Engineer at GemHaus.
-
 Computer Science degree from FAESA (2021 to 2024).
 
 ## What I work with
