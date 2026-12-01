@@ -1,94 +1,54 @@
-# Hey there! I'm Gabriel Souza 👋
+# Gabriel Alves
 
-## 👨‍💻 About Me  
-I'm a **Full Stack Engineer** passionate about building **scalable applications** with **TypeScript, Next.js, Node.js, and PostgreSQL**.  
-I enjoy working across the stack, tackling complex challenges, and building clean, efficient solutions.  
+Software Engineer. I build fullstack products with TypeScript, Next.js, Node.js and PostgreSQL, and I ship LLM agents with tool calling and evals.
 
-🔧 Currently working at **GemHaus** (AI-powered real estate platform delivering market intelligence and detailed property analysis reports.)
+I currently work as a Software Engineer at GemHaus.
 
-🎓 **Bachelor’s Degree in Computer Science** — FAESA - ES (2021 - 2024)
+Computer Science degree from FAESA (2021 to 2024).
 
-## 🌐 Projects
+## What I work with
 
-### <a href="https://smart-translator-ai.vercel.app" target="_blank">Smart Translator (Live)</a>  
-> AI-powered translator leveraging **Google Gemini** to convert text between English and Portuguese, also generating contextual example phrases.  
-🎥 <a href="https://youtube.com/playlist?list=PL21OVMBXdJI7-WFSrWEE9VZ67NsVAdIw3&si=McRFxJUrwY9Zs6UK" target="_blank">Watch the Dev Playlist</a>
-
-### <a href="https://student-identification.vercel.app/" target="_blank">Decentralized Student ID (Live)</a>  
-> Secure student identification platform built on **Ethereum smart contracts**, enabling encrypted, verifiable IDs.
-
-### <a href="https://github.com/SouzaGabriel26/onde-ir" target="_blank">OndeIr – Social Network (WIP)</a>  
-> Fullstack social platform to **discover and review** restaurants, bars, and more — focused on curated food experiences.
-
----
-
-## 🛠️ Technologies and Tools  
-
-### **Languages & Frameworks**  
 <p>
-  <img title="TypeScript" alt="TypeScript" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/typescript.png" />
-  <img title="JavaScript" alt="JavaScript" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/javascript.png" />
-  <img title="Node.js" alt="Node.js" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/node_js.png" />
-  <img title="Next.js" alt="Next.js" width="50px" height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
-  <img title="React" alt="React" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" />
-  <img title="Express.js" alt="Express.js" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/express.png" />
-  <img title="NestJS" alt="NestJS" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/nest_js.png" />
-  <img title="Solidity" alt="Solidity" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/solidity.png" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat" />
+  <img alt="Zod" src="https://img.shields.io/badge/Zod-structured%20outputs-3068B7?style=flat" />
+  <img alt="Langfuse" src="https://img.shields.io/badge/Langfuse-evals%20and%20tracing-000000?style=flat" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-skill-555555?style=flat" />
+  <img alt="RAG" src="https://img.shields.io/badge/RAG-skill-555555?style=flat" />
 </p>
 
-### **Databases & Cloud**  
-<p>
-  <img title="PostgreSQL" alt="PostgreSQL" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postgresql.png" />
-  <img title="Prisma ORM" alt="Prisma" width="50px" height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" />
-  <img title="AWS" alt="AWS" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/aws.png" />
-  <img title="Docker" alt="Docker" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/docker.png" />
-</p>
+In production I have shipped a multi agent report pipeline in which the pipeline itself orchestrates. Deterministic steps fetch and scrape data in parallel. Small tool using agents then extract listing signals, check API data against listings, and band comps. Valuation stays deterministic. I have also built a LangGraph agent with human in the loop, where the team reviews a campaign draft before it is sent. Structured outputs are validated with Zod. I evaluate agents offline and in production with Langfuse (tracing and evals).
 
-### **Dev & Testing**  
-<p>
-  <img title="Git" alt="Git" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/git.png" />
-  <img title="GitHub" alt="GitHub" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/github.png" />
-  <img title="CI/CD" alt="CI/CD" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/ci_cd.png" />
-  <img title="Jest" alt="Jest" width="50px" height="50px" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/jest.png" />
-  <img title="Vitest" alt="Vitest" width="50px" height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-plain.svg" />
-</p>
+Python, MCP and RAG are part of my stack as skills I am still deepening. I have not shipped production RAG yet.
 
+```mermaid
+flowchart LR
+  request[User request] --> pipeline[Deterministic pipeline]
+  pipeline --> fetch[Parallel fetches and scrapes]
+  fetch --> agents[Scoped tool using agents]
+  agents --> signals[Listing signals]
+  agents --> check[API versus listing check]
+  agents --> band[Comp banding]
+  signals --> result[Deterministic valuation]
+  check --> result
+  band --> result
+  result --> langfuse[Langfuse tracing and evals]
+```
 
+## Projects
 
----
+**Weather Agent**
+A LangGraph agent with a Next.js chat UI. The model decides when to call a weather tool and the backend streams each step to the browser over SSE. There is a video walkthrough in the repo. This is a scoped exercise (stub weather tool, no live deploy).
+https://github.com/SouzaGabriel26/weather-agent
 
-## 📈 GitHub Stats  
+**Decentralized Student ID**
+A Next.js app for student ID cards issued on Ethereum.
+Live: https://student-identification.vercel.app
 
-<table>
-  <tr>
-    <td>
-      <img
-        align="left"
-        src="https://github-readme-stats.vercel.app/api?username=souzagabriel26&theme=dark&hide_border=false&include_all_commits=true&count_private=true"
-        alt="Github stats"
-      />
-    </td>
-    <td>
-      <img
-        align="left"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=souzagabriel26&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
-        alt="Github stats"
-      />
-    </td>
-    <td>
-      <br />
-      <img
-        align="left"
-        src="https://github-readme-streak-stats.herokuapp.com/?user=souzagabriel26&theme=dark&hide_border=false"
-        alt="Github stats"
-      />
-    </td>
-  </tr>
-</table>
+I also contributed to team repos, including ZKSettle (Solana compliance, https://github.com/yuribodo/zksettle) and Proof of Learn (AI study roadmaps, https://github.com/yuribodo/proof-of-learn).
 
----
-
-## 📫 Connect with Me  
-
-- [LinkedIn](https://linkedin.com/in/souzagabriel26)
-- 📧 [Email](mailto:gbsouzadeveloper@gmail.com)
+## Contact
+LinkedIn: https://www.linkedin.com/in/souzagabriel26/
+Email: gbsouzadeveloper@gmail.com
