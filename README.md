@@ -19,23 +19,34 @@ Computer Science degree from FAESA (2021 to 2024).
   <img alt="RAG" src="https://img.shields.io/badge/RAG-skill-555555?style=flat" />
 </p>
 
-In production I have shipped a multi agent report pipeline in which the pipeline itself orchestrates. Deterministic steps fetch and scrape data in parallel. Small tool using agents then extract listing signals, check API data against listings, and band comps. Valuation stays deterministic. I have also built a LangGraph agent with human in the loop, where the team reviews a campaign draft before it is sent. Structured outputs are validated with Zod. I evaluate agents offline and in production with Langfuse (tracing and evals).
+In production I have shipped a multi agent pipeline in which the pipeline itself orchestrates, and an agent with human in the loop review. Structured outputs are validated with Zod, and I evaluate agents offline and in production with Langfuse (tracing and evals). Python, MCP and RAG are also part of my stack.
 
-Python, MCP and RAG are also part of my stack.
+## How I build agents
+
+**Agent loop**
 
 ```mermaid
 flowchart LR
-  request[User request] --> pipeline[Deterministic pipeline]
-  pipeline --> fetch[Parallel fetches and scrapes]
-  fetch --> agents[Scoped tool using agents]
-  agents --> signals[Listing signals]
-  agents --> check[API versus listing check]
-  agents --> band[Comp banding]
-  signals --> result[Deterministic valuation]
-  check --> result
-  band --> result
-  result --> langfuse[Langfuse tracing and evals]
+  input[Input] --> model[Model]
+  model -->|optional tool call| tool[Tool]
+  tool -->|result always returns| model
+  model --> output[Final answer]
+  model -.-> trace[Tracing and evals]
 ```
+
+The model decides whether to call a tool. Every tool result goes back to the model before it answers.
+
+**Deterministic pipeline with small agents**
+
+```mermaid
+flowchart LR
+  request[Request] --> steps[Deterministic steps in parallel]
+  steps --> agents[Small scoped agents]
+  agents --> result[Deterministic result]
+  result -.-> trace[Tracing and evals]
+```
+
+The pipeline orchestrates, small agents handle scoped judgment, and the final result stays deterministic.
 
 ## Projects
 
