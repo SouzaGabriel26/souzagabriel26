@@ -56,7 +56,7 @@ https://github.com/SouzaGabriel26/weather-agent
 A Next.js app for student ID cards issued on Ethereum.
 Live: https://student-identification.vercel.app
 
-I also contributed to team repos, including ZKSettle (Solana compliance, https://github.com/yuribodo/zksettle) and Proof of Learn (AI study roadmaps, https://github.com/yuribodo/proof-of-learn).
+I also built with teams in hackathons, including ZKSettle (Solana compliance, https://github.com/yuribodo/zksettle) and Proof of Learn (AI study roadmaps, https://github.com/yuribodo/proof-of-learn).
 
 ## Contact
 LinkedIn: https://www.linkedin.com/in/souzagabriel26/
